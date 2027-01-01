@@ -22,13 +22,13 @@ Mais de 10 anos em TI corporativa, nos setores de saúde, varejo e sistemas de g
 
 ## Experiência
 
-| Empresa | Sistemas e atuação |
+| Empresa | Atuação |
 | --- | --- |
 | TTH Barilan | Escola Web |
-| Dasa | Prontuário eletrônico (MV, PEP) e imagens médicas (PACS/RIS) |
-| Consulters | Liderança da equipe de suporte do ERP hospitalar MV |
-| Alterdata | Implantação de sistemas de gestão, mapeamento de processos e treinamento |
-| Zinzane | Sistemas de varejo e administrativos |
+| Dasa | **Analista de Sistemas**, out/2022 a mai/2024. Suporte a prontuário eletrônico (MV Soul, PEP) e PACS/RIS, backup e transmissão de imagens médicas, treinamento de usuários |
+| Consulters | **Líder de Equipe de Suporte**, jun/2021 a set/2022. Help desk e suporte do ERP hospitalar MV |
+| Alterdata Software | **Consultor VIP**, abr/2013 a abr/2019. Implantação de sistemas de gestão de ponta a ponta, mapeamento de processos e dicionários de dados |
+| Zinzane | **Analista de Sistemas**, fev/2011 a set/2012. Sistemas administrativos e de varejo (PDVNET, PROSOFT), TEF e rede |
 
 ## Ferramentas
 
