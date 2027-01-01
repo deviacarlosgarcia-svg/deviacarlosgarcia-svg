@@ -4,7 +4,7 @@
 
 Mais de 10 anos de experiência em tecnologia, nos setores de educação, saúde e varejo. Implanto sistemas de gestão de ponta a ponta: levantamento de processos, configuração, migração, treinamento e suporte pós-implantação. Também trabalho com automação em n8n, integrações por APIs e webhooks, PostgreSQL e agentes de IA.
 
-Disponível para trabalho remoto, ou híbrido e presencial no Rio de Janeiro.
+**Aberto a novas oportunidades:** remoto, ou híbrido e presencial no Rio de Janeiro.
 
 [LinkedIn](https://www.linkedin.com/in/carlosgarcia-ia) · [carlosgarcia.tech](https://carlosgarcia.tech) · [dev.ia.carlosgarcia@gmail.com](mailto:dev.ia.carlosgarcia@gmail.com)
 
@@ -26,7 +26,7 @@ Disponível para trabalho remoto, ou híbrido e presencial no Rio de Janeiro.
 
 | Empresa | Cargo | Período | Atuação |
 | --- | --- | --- | --- |
-| TTH Barilan | Analista de Sistemas | jun/2024 – atual | Tecnologia da escola, sistema Escola Web, automações para financeiro, RH e pedagógico, treinamento |
+| TTH Barilan | Analista de Sistemas (PJ) | jun/2024 – atual | Tecnologia da escola, sistema Escola Web, automações para financeiro, RH e pedagógico, treinamento |
 | Dasa | Analista de Sistemas | out/2022 – mai/2024 | Sistemas de saúde: MV Soul, PEP e PACS/RIS |
 | Consulters | Líder de Equipe de Suporte | jun/2021 – set/2022 | Suporte do ERP hospitalar MV |
 | Alterdata | Consultor VIP | abr/2013 – abr/2019 | Implantação e suporte de sistemas de gestão |
