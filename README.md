@@ -12,7 +12,7 @@ Mais de 10 anos de experiência em tecnologia, nos setores de educação, saúde
 
 **[Assistente de atendimento com IA](https://chat.carlosgarcia.tech)**: conversa no chat, guarda o histórico em PostgreSQL, classifica o lead como frio, morno ou quente e avisa quando uma pessoa precisa assumir. Feito em n8n, em servidor próprio. [Estudo de caso](https://carlosgarcia.tech/caso-assistente-ia.html)
 
-**[MK Malas](https://mkmalas.com.br)**: operação digital do meu negócio próprio de aluguel de malas de viagem. O cliente faz o orçamento no site, com frete pelo CEP e disponibilidade por data, e paga por Pix ou cartão. A confirmação do pagamento chega por webhook do Asaas e libera a reserva. Contrato, lembretes ao cliente e avisos à equipe também são automáticos. São mais de 20 workflows ativos no n8n.
+**[MK Malas](https://mkmalas.com.br)**: operação digital do meu negócio próprio de aluguel de malas de viagem. O cliente faz o orçamento no site, com frete pelo CEP e disponibilidade por data, e paga por Pix ou cartão. A confirmação do pagamento chega por webhook do Asaas e libera a reserva. O contrato é gerado para aprovação da equipe, e os lembretes ao cliente saem sozinhos. São mais de 20 workflows ativos no n8n.
 
 **[Formulário de contato do site](https://carlosgarcia.tech)**: webhook no n8n com validação de dados, limite de envios e proteção contra spam.
 
